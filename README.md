@@ -3,6 +3,7 @@
 Plan-then-execute block stacking on a physical Franka Emika Panda arm: AprilTag perception, Jacobian-based inverse kinematics, and step-by-step verification with safe stops. Built by a team of four for MEAM 5200 (Introduction to Robotics) at the University of Pennsylvania, Fall 2026. Developed in Gazebo, then tested on hardware.
 
 ![Demo](media/Static_Blocks_Sim.gif)
+*Autonomous static block stacking in Gazebo simulation.*
 
 > **About the code:** this is a course project, so the source code is not public, in line with the course's academic integrity policy. I'm happy to walk through the implementation.
 
