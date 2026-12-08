@@ -6,7 +6,7 @@ Plan-then-execute block stacking on a physical Franka Emika Panda arm: AprilTag 
 
 *Autonomous static block stacking in Gazebo simulation.*
 
-> **About the code:** this is a course project, so the source code is not public, in line with the course's academic integrity policy. I'm happy to walk through the implementation.
+> **About the code:** This is a course project, so the source code is not public. I'm happy to walk through the implementation.
 
 ---
 
